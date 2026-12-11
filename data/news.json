@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T10:11:11Z",
-  "count": 103,
+  "updatedAt": "2026-12-11T11:24:44Z",
+  "count": 104,
   "items": [
     {
       "id": "odekake-JQWk9srXeB2MLe2v1cxt",
@@ -10,7 +10,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-02-27T00:00:00.000Z",
       "endsAt": "2027-02-27T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:02Z"
+      "fetchedAt": "2026-12-11T11:23:40Z"
     },
     {
       "id": "odekake-QYdv3xDJPGuT64AdwS0W",
@@ -20,7 +20,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-02-20T00:00:00.000Z",
       "endsAt": "2027-02-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:30Z"
+      "fetchedAt": "2026-12-11T11:24:07Z"
     },
     {
       "id": "odekake-1jkvfKoCZ3ZWnGB7KTAW",
@@ -30,7 +30,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-24T00:00:00.000Z",
       "endsAt": "2027-01-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:08:43Z"
+      "fetchedAt": "2026-12-11T11:22:30Z"
     },
     {
       "id": "odekake-EIx12urqTC7iI1osrTS8",
@@ -40,7 +40,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-19T00:00:00.000Z",
       "endsAt": "2027-01-19T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:09:35Z"
+      "fetchedAt": "2026-12-11T11:23:21Z"
     },
     {
       "id": "odekake-fntQQ9krsewv4Rrnkomx",
@@ -50,7 +50,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-13T00:00:00.000Z",
       "endsAt": "2027-01-13T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:09:43Z"
+      "fetchedAt": "2026-12-11T11:23:26Z"
     },
     {
       "id": "odekake-qf5XnlC3IxJl3VaH0Ijx",
@@ -60,7 +60,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-12T00:00:00.000Z",
       "endsAt": "2027-01-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:28Z"
+      "fetchedAt": "2026-12-11T11:24:05Z"
     },
     {
       "id": "odekake-N9yHdGqzJHU8VDPgr2cb",
@@ -70,7 +70,17 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-07T00:00:00.000Z",
       "endsAt": "2027-01-07T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:16Z"
+      "fetchedAt": "2026-12-11T11:23:55Z"
+    },
+    {
+      "id": "odekake-uTErTsf49UPSV7asxKex",
+      "title": "（名谷図書館）みょうだに読書の会 12月27日",
+      "summary": "気軽に本についておはなしするゆる～い会です。 見学だけでもＯＫ ＜対象：中学生～大人＞ 毎月第４日曜 10時20分～12時10分 事前申し込み先着8名 11月22日(日)では、本の分野やテーマは自由です。おすすめの本、作品についておはなしください。",
+      "url": "https://event.city.kobe.lg.jp/event/uTErTsf49UPSV7asxKex",
+      "source": "おでかけKOBE",
+      "startsAt": "2026-12-27T00:00:00.000Z",
+      "endsAt": "2026-12-27T00:00:00.000Z",
+      "fetchedAt": "2026-12-11T11:24:24Z"
     },
     {
       "id": "odekake-2Frl82u9wnwPUOvAQr5B",
@@ -80,7 +90,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-26T00:00:00.000Z",
       "endsAt": "2026-12-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:08:45Z"
+      "fetchedAt": "2026-12-11T11:22:35Z"
     },
     {
       "id": "odekake-O9jexk2riBShdrLIFb7O",
@@ -90,7 +100,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-22T00:00:00.000Z",
       "endsAt": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:20Z"
+      "fetchedAt": "2026-12-11T11:23:58Z"
     },
     {
       "id": "odekake-NTlVgQeYoEqvQgVNGSLL",
@@ -100,7 +110,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-19T00:00:00.000Z",
       "endsAt": "2026-12-19T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:19Z"
+      "fetchedAt": "2026-12-11T11:23:58Z"
     },
     {
       "id": "odekake-xYmXdYNDhQGtJNKzWCQQ",
@@ -110,7 +120,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-17T00:00:00.000Z",
       "endsAt": "2026-12-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:11:03Z"
+      "fetchedAt": "2026-12-11T11:24:36Z"
     },
     {
       "id": "odekake-beb50nNqH76mTTUK8mbH",
@@ -120,7 +130,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-13T00:00:00.000Z",
       "endsAt": "2026-12-13T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:09:19Z"
+      "fetchedAt": "2026-12-11T11:23:09Z"
     },
     {
       "id": "odekake-1iDPzve37OA1mGmoP3dn",
@@ -130,7 +140,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-12T00:00:00.000Z",
       "endsAt": "2026-12-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:08:41Z"
+      "fetchedAt": "2026-12-11T11:22:29Z"
     },
     {
       "id": "odekake-mdiojGSmTA4I7LuRzZlW",
@@ -140,7 +150,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-12T00:00:00.000Z",
       "endsAt": "2026-12-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:14Z"
+      "fetchedAt": "2026-12-11T11:23:51Z"
     },
     {
       "id": "odekake-mG29RHfFTOT1TdjBsGRL",
@@ -160,7 +170,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-06T00:00:00.000Z",
       "endsAt": "2026-12-06T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:10:31Z"
+      "fetchedAt": "2026-12-11T11:24:08Z"
     },
     {
       "id": "odekake-CEzrHbIhFxW5PNT9r899",
@@ -290,7 +300,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-11-14T00:00:00.000Z",
       "endsAt": "2027-01-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-10T10:09:50Z"
+      "fetchedAt": "2026-12-11T11:23:31Z"
     },
     {
       "id": "odekake-pnQUd2EAL7atdYSLEqT7",
