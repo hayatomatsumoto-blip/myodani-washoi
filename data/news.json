@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T09:27:29Z",
-  "count": 105,
+  "updatedAt": "2026-12-14T09:52:06Z",
+  "count": 111,
   "items": [
     {
       "id": "odekake-JQWk9srXeB2MLe2v1cxt",
@@ -10,7 +10,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-02-27T00:00:00.000Z",
       "endsAt": "2027-02-27T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:31Z"
+      "fetchedAt": "2026-12-14T09:51:03Z"
     },
     {
       "id": "odekake-QYdv3xDJPGuT64AdwS0W",
@@ -20,7 +20,47 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-02-20T00:00:00.000Z",
       "endsAt": "2027-02-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:56Z"
+      "fetchedAt": "2026-12-14T09:51:28Z"
+    },
+    {
+      "id": "odekake-jTFHbu8dpen6cdhvvmGm",
+      "title": "パパっこクラブ（2/6）",
+      "summary": "パパと一緒に、時にはダイナミックに時にはゆったりと…色んな遊びを楽しんでいます。 今月はパパと手作りおもちゃで遊ぼう♪",
+      "url": "https://event.city.kobe.lg.jp/event/jTFHbu8dpen6cdhvvmGm",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-02-06T00:00:00.000Z",
+      "endsAt": "2027-02-06T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:51:03Z"
+    },
+    {
+      "id": "odekake-mvMCvO3VDfDd4OD4C9Dy",
+      "title": "多井畑竹ひごクラフトワークショップ開催",
+      "summary": "須磨区と垂水区にまたがる多井畑西地区では、里地里山の再生に向けて放置竹林の整備を進めており、伐採した竹の活用を含め、楽しく参加できる里山保全活動のプログラムを実施しています。 今回は、北区で竹細工を竹の利活用の一つとして取り組んでいる、淡河バンブープロジェクトさんのご協力で、小さな竹かご（四海波花籠）を作るワークショップを行います。 竹細工にご興味のある方、是非参加ください。",
+      "url": "https://event.city.kobe.lg.jp/event/mvMCvO3VDfDd4OD4C9Dy",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-02-06T00:00:00.000Z",
+      "endsAt": "2027-02-06T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:51:16Z"
+    },
+    {
+      "id": "odekake-jE9upT7uDvKx82bwcms0",
+      "title": "(名谷図書館）おひざのうえのお話会2月4日",
+      "summary": "絵本の読み聞かせや手遊び ＜対象：0歳～1歳の子供と保護者＞ 毎月第1木曜 11時00分～11時15分 当日先着10組",
+      "url": "https://event.city.kobe.lg.jp/event/jE9upT7uDvKx82bwcms0",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-02-04T00:00:00.000Z",
+      "endsAt": "2027-02-04T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:51:02Z"
+    },
+    {
+      "id": "odekake-BnfE3y0b3hR99CKOsK3T",
+      "title": "マタニティーママの日（1/26）",
+      "summary": "妊娠中のママが集まって、ゆったりとお茶を飲みながらお喋りしたり簡単なベビーの小物を作ったりしています。兄弟姉妹の参加もＯＫです♪",
+      "url": "https://event.city.kobe.lg.jp/event/BnfE3y0b3hR99CKOsK3T",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-01-26T00:00:00.000Z",
+      "endsAt": "2027-01-26T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:50:18Z"
     },
     {
       "id": "odekake-1jkvfKoCZ3ZWnGB7KTAW",
@@ -30,7 +70,17 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-24T00:00:00.000Z",
       "endsAt": "2027-01-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:25:20Z"
+      "fetchedAt": "2026-12-14T09:49:34Z"
+    },
+    {
+      "id": "odekake-DOHIlkCmI0awzJDKSoBm",
+      "title": "（名谷図書館）ふたばおはなし会1月21日",
+      "summary": "絵本の読み聞かせや手遊び ＜対象：1歳～2歳の子供と保護者＞ 毎月第3木曜 11時00分～11時15分 当日先着10組",
+      "url": "https://event.city.kobe.lg.jp/event/DOHIlkCmI0awzJDKSoBm",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-01-21T00:00:00.000Z",
+      "endsAt": "2027-01-21T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:50:34Z"
     },
     {
       "id": "odekake-EIx12urqTC7iI1osrTS8",
@@ -40,7 +90,17 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-19T00:00:00.000Z",
       "endsAt": "2027-01-19T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:11Z"
+      "fetchedAt": "2026-12-14T09:50:37Z"
+    },
+    {
+      "id": "odekake-vzic9XaAKRChp4ob4jsX",
+      "title": "(名谷図書館）みつばおはなし会1月16日",
+      "summary": "絵本の読み聞かせや手遊び ＜対象：2歳～4歳の子供と保護者＞ 毎月第3土曜 11時00分～11時30分 当日先着10組",
+      "url": "https://event.city.kobe.lg.jp/event/vzic9XaAKRChp4ob4jsX",
+      "source": "おでかけKOBE",
+      "startsAt": "2027-01-16T00:00:00.000Z",
+      "endsAt": "2027-01-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T09:51:48Z"
     },
     {
       "id": "odekake-fntQQ9krsewv4Rrnkomx",
@@ -50,7 +110,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-13T00:00:00.000Z",
       "endsAt": "2027-01-13T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:15Z"
+      "fetchedAt": "2026-12-14T09:50:42Z"
     },
     {
       "id": "odekake-qf5XnlC3IxJl3VaH0Ijx",
@@ -60,7 +120,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-12T00:00:00.000Z",
       "endsAt": "2027-01-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:55Z"
+      "fetchedAt": "2026-12-14T09:51:27Z"
     },
     {
       "id": "odekake-cMTq1jYEc7I9ITkuCHtp",
@@ -70,7 +130,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-09T00:00:00.000Z",
       "endsAt": "2027-01-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:03Z"
+      "fetchedAt": "2026-12-14T09:50:26Z"
     },
     {
       "id": "odekake-N9yHdGqzJHU8VDPgr2cb",
@@ -80,7 +140,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2027-01-07T00:00:00.000Z",
       "endsAt": "2027-01-07T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:46Z"
+      "fetchedAt": "2026-12-14T09:51:17Z"
     },
     {
       "id": "odekake-uTErTsf49UPSV7asxKex",
@@ -90,7 +150,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-27T00:00:00.000Z",
       "endsAt": "2026-12-27T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:27:10Z"
+      "fetchedAt": "2026-12-14T09:51:45Z"
     },
     {
       "id": "odekake-2Frl82u9wnwPUOvAQr5B",
@@ -100,7 +160,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-26T00:00:00.000Z",
       "endsAt": "2026-12-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:25:24Z"
+      "fetchedAt": "2026-12-14T09:49:40Z"
     },
     {
       "id": "odekake-O9jexk2riBShdrLIFb7O",
@@ -110,7 +170,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-22T00:00:00.000Z",
       "endsAt": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:50Z"
+      "fetchedAt": "2026-12-14T09:51:22Z"
     },
     {
       "id": "odekake-NTlVgQeYoEqvQgVNGSLL",
@@ -120,7 +180,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-19T00:00:00.000Z",
       "endsAt": "2026-12-19T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:48Z"
+      "fetchedAt": "2026-12-14T09:51:19Z"
     },
     {
       "id": "odekake-xYmXdYNDhQGtJNKzWCQQ",
@@ -130,7 +190,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-17T00:00:00.000Z",
       "endsAt": "2026-12-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:27:22Z"
+      "fetchedAt": "2026-12-14T09:51:58Z"
     },
     {
       "id": "odekake-beb50nNqH76mTTUK8mbH",
@@ -180,7 +240,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-12-06T00:00:00.000Z",
       "endsAt": "2026-12-06T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:57Z"
+      "fetchedAt": "2026-12-14T09:51:29Z"
     },
     {
       "id": "odekake-CEzrHbIhFxW5PNT9r899",
@@ -310,7 +370,7 @@
       "source": "おでかけKOBE",
       "startsAt": "2026-11-14T00:00:00.000Z",
       "endsAt": "2027-01-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-13T09:26:21Z"
+      "fetchedAt": "2026-12-14T09:50:50Z"
     },
     {
       "id": "odekake-pnQUd2EAL7atdYSLEqT7",
